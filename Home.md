@@ -4,7 +4,7 @@
 
 	1. Hnappurinn var hvort sem er tengdur í 5V, svo ef að hann er tengdur við 5V í tvo staði getur hann ekki breytt straumnum í neina leið, svo ljósið verður alltaf kveikt.
 	2. Hnappurinn er tengdur við GND og 5V, og með því var hann partur af hringinum af rafmagni og gat byrjar og stöðvað straum í gegnum hringinn, en ef það var bara tengt við 5V þá getur það ekkert breytt lengur í straumnum.
-	3. (vid hérna)
+	3. (kóði)
 
 ## 5.2
 
@@ -19,7 +19,7 @@
 	1. AnalogRead er 10-bit vél, svo það getur fengið hluti frá 0-1023, en AnalogWrite er 8-bit, svo það getur bara fengið hluti frá 0-255, svo AnalogRead tekur inn eitthvað frá 0-1023 og map breytir því í eitthvað sem er frá 0-255 fyrir AnalogWrite.
 
 ## 5.5
-	1. X
+	1. (kóði)
 	2.pulsein() býður eftir t.d. HIGH straum, svo það býður eftir að straumurinn verður LOW, svo HIGH, telur hve lengi það er HIGH, svo verður LOW aftur, ef að það verður ekki LOW aftur fyrir timeout-ið þá skilar það inn 0, timeout er þá hve lengi það bíður fyrir LOW aftur áður en það annaðhvort skilar inn 0 eða skilar inn venjulega inputinu.
 
 ## 5.6
