@@ -20,12 +20,12 @@
 
 ## 5.5
 1. [kóði](https://github.com/ghrafn/VERK-Verkefni6/blob/master/verk2.ino)
-2.pulsein() býður eftir t.d. HIGH straum, svo það býður eftir að straumurinn verður LOW, svo HIGH, telur hve lengi það er HIGH, svo verður LOW aftur, ef að það verður ekki LOW aftur fyrir timeout-ið þá skilar það inn 0, timeout er þá hve lengi það bíður fyrir LOW aftur áður en það annaðhvort skilar inn 0 eða skilar inn venjulega inputinu.
+2. pulsein() býður eftir t.d. HIGH straum, svo það býður eftir að straumurinn verður LOW, svo HIGH, telur hve lengi það er HIGH, svo verður LOW aftur, ef að það verður ekki LOW aftur fyrir timeout-ið þá skilar það inn 0, timeout er þá hve lengi það bíður fyrir LOW aftur áður en það annaðhvort skilar inn 0 eða skilar inn venjulega inputinu.
 
 ## 5.6
-1.Rafþéttirnir jafna spennuna við upphafs hreyfingu á servo motor. Það þarf samt að passa sig á að tengja það við   réttar snúrur, annars geta rafþéttir sprungið og eyðilagst.
+1. Rafþéttirnir jafna spennuna við upphafs hreyfingu á servo motor. Það þarf samt að passa sig á að tengja það við   réttar snúrur, annars geta rafþéttir sprungið og eyðilagst.
 2. Servó mótor er ákveðin tegund mótor sem hefur upphaf og enda punkt sem nær bara hálfan hring, það er hægt að segja mótorinum nákvæmlega hvaða staðsetningu það á að fara í þessum hálfa hring.
 
 ## 5.7
-1.Duty Cycle segir um hlutfall tíðninar frá arduino-inu, það er með ákveðin tíðni (segjum 500hz) og það getur gefið t.d. 50% af því (sem er þá 250hz)	
-2.Hertz mælir tíðni sveifla, t.d. ljós/hljóð-tíðni
+1. Duty Cycle segir um hlutfall tíðninar frá arduino-inu, það er með ákveðin tíðni (segjum 500hz) og það getur gefið t.d. 50% af því (sem er þá 250hz)	
+2. Hertz mælir tíðni sveifla, t.d. ljós/hljóð-tíðni
