@@ -2,9 +2,9 @@
 
 ## 5.1
 
-	1. Hnappurinn var hvort sem er tengdur í 5V, svo ef að hann er tengdur við 5V í tvo staði getur hann ekki breytt straumnum í neina leið, svo ljósið verður alltaf kveikt.
-	2. Hnappurinn er tengdur við GND og 5V, og með því var hann partur af hringinum af rafmagni og gat byrjar og stöðvað straum í gegnum hringinn, en ef það var bara tengt við 5V þá getur það ekkert breytt lengur í straumnum.
-	3. (kóði)
+1. Hnappurinn var hvort sem er tengdur í 5V, svo ef að hann er tengdur við 5V í tvo staði getur hann ekki breytt straumnum í neina leið, svo ljósið verður alltaf kveikt.
+2. Hnappurinn er tengdur við GND og 5V, og með því var hann partur af hringinum af rafmagni og gat byrjar og stöðvað straum í gegnum hringinn, en ef það var bara tengt við 5V þá getur það ekkert breytt lengur í straumnum.
+3. (kóði)
 
 ## 5.2
 
@@ -30,5 +30,3 @@
 	1.Duty Cycle segir um hlutfall tíðninar frá arduino-inu, það er með ákveðin tíðni (segjum 500hz)
  og það getur gefið t.d. 50% af því (sem er þá 250hz)	
         2.Hertz mælir tíðni sveifla, t.d. ljós/hljóð-tíðni
-
-
