@@ -4,7 +4,7 @@
 
 1. Hnappurinn var hvort sem er tengdur í 5V, svo ef að hann er tengdur við 5V í tvo staði getur hann ekki breytt straumnum í neina leið, svo ljósið verður alltaf kveikt.
 2. Hnappurinn er tengdur við GND og 5V, og með því var hann partur af hringinum af rafmagni og gat byrjar og stöðvað straum í gegnum hringinn, en ef það var bara tengt við 5V þá getur það ekkert breytt lengur í straumnum.
-3. (kóði)
+3. [kóði](https://github.com/ghrafn/VERK-Verkefni6/blob/master/verk1.ino)
 
 ## 5.2
 
