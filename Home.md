@@ -6,7 +6,7 @@
 2. Hnappurinn er tengdur við GND og 5V, og með því var hann partur af hringinum af rafmagni og gat byrjar og stöðvað straum í gegnum hringinn, en ef það var bara tengt við 5V þá getur það ekkert breytt lengur í straumnum.
 3. [kóði](https://github.com/ghrafn/VERK-Verkefni6/blob/master/verk1.ino)
  
-[![Pushbutton] (https://img.youtube.com/vi/KueqF9VWbYA/0.jpg) (https://www.youtube.com/watch?v=KueqF9VWbYA)
+[![Pushbutton] (https://img.youtube.com/vi/KueqF9VWbYA/0.jpg) (https://www.youtube.com/watch?v=KueqF9VWbYA)]
 
 ## 5.2
 
